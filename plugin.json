@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "scrapebadger",
+  "version": "1.0.0",
+  "description": "Web scraping for AI agents: Google, Twitter/X, Amazon, TikTok, Instagram, YouTube, Reddit, LinkedIn, marketplaces, AI answers and any URL, as JSON. Skills plus the hosted ScrapeBadger MCP server.",
+  "author": { "name": "ScrapeBadger", "email": "support@scrapebadger.com", "url": "https://scrapebadger.com" },
+  "homepage": "https://scrapebadger.com",
+  "repository": "https://github.com/scrape-badger/agent-skills",
+  "license": "MIT",
+  "keywords": ["web-scraping", "serp", "mcp", "social-media", "ecommerce", "ai-visibility", "agent-skills"]
+}

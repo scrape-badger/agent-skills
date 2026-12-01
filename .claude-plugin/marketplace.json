@@ -1,0 +1,15 @@
+{
+  "name": "scrapebadger",
+  "owner": { "name": "ScrapeBadger", "email": "support@scrapebadger.com" },
+  "metadata": { "description": "The official ScrapeBadger plugin for Claude Code." },
+  "plugins": [
+    {
+      "name": "scrapebadger",
+      "source": "./",
+      "description": "Web scraping skills and the hosted ScrapeBadger MCP server.",
+      "version": "1.0.0",
+      "homepage": "https://scrapebadger.com",
+      "license": "MIT"
+    }
+  ]
+}
